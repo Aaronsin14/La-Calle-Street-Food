@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Menú - La Calle Street Food</title>
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h2>LA CALLE</h2>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="menu.html">Menú</a>
+</nav>
+
+</header>
+
+
+<!-- HERO MENU -->
+
+<section class="menu-hero">
+
+<h1>NUESTRO MENÚ</h1>
+<p>Street Food real, sabor real 🔥</p>
+
+</section>
+
+
+<!-- CATEGORIAS VISUALES -->
+
+<section class="menu-categorias">
+
+<div class="categoria" onclick="mostrar('hamburguesas')">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<h3>🍔 Hamburguesas</h3>
+</div>
+
+<div class="categoria" onclick="mostrar('carnes')">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<h3>🥩 Carnes</h3>
+</div>
+
+<div class="categoria" onclick="mostrar('cocteles')">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307">
+<h3>🍹 Cocteles</h3>
+</div>
+
+<div class="categoria" onclick="mostrar('gaseosas')">
+<img src="https://images.unsplash.com/photo-1544148103-0773bf10d330">
+<h3>🥤 Gaseosas</h3>
+</div>
+
+</section>
+
+
+<!-- PRODUCTOS DINAMICOS -->
+
+<section class="section">
+
+<div id="contenedor-menu" class="cards"></div>
+
+</section>
+
+
+</body>
+</html>
